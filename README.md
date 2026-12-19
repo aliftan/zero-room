@@ -36,8 +36,3 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-
-## 📧 Contact
-
-For any inquiries, please contact us at [aliftan29@gmail.com](mailto:aliftan29@gmail.com).
